@@ -54,10 +54,10 @@
 ### 🛠️ Featured Work
 <p align="center">
   <a href="https://github.com/drozdoff-dev/ai-changelogger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=drozdoff-dev&repo=ai-changelogger&theme=tokyonight&hide_border=true&border_radius=10" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=drozdoff-dev&repo=ai-changelogger&theme=tokyonight&hide_border=true&border_radius=11" />
   </a>
   <a href="https://github.com/drozdoff-dev/ConfluxRTC-go">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=drozdoff-dev&repo=ConfluxRTC-go&theme=tokyonight&hide_border=true&border_radius=10" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=drozdoff-dev&repo=ConfluxRTC-go&theme=tokyonight&hide_border=true&border_radius=11" />
   </a>
 </p>
 
